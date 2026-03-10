@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshBin Power Washing</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f5;
+color:#333;
+}
+
+header{
+background:#0b5d3b;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:white;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+color:#555;
+}
+
+.button{
+background:#0b5d3b;
+color:white;
+padding:15px 25px;
+border:none;
+border-radius:6px;
+margin-top:20px;
+display:inline-block;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+text-align:center;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.price-box{
+background:white;
+padding:25px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.why{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input, textarea{
+padding:12px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+footer{
+background:#0b5d3b;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>FreshBin Power Washing</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#how">How It Works</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h1>Make Your Trash Cans Smell and Look Brand New</h1>
+
+<p>FreshBin Power Washing professionally cleans, sanitizes, and deodorizes your trash and recycling bins so your home stays clean and odor-free.</p>
+
+<a class="button" href="#contact">Get a Free Quote</a>
+
+</section>
+
+
+<section class="section" id="services">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Trash Can Cleaning</h3>
+<p>Deep pressure washing removes grime, bacteria, and odors.</p>
+</div>
+
+<div class="card">
+<h3>Recycling Bin Cleaning</h3>
+<p>Remove sticky residue and bad smells from recycling bins.</p>
+</div>
+
+<div class="card">
+<h3>Monthly Plans</h3>
+<p>Keep your bins clean all year with regular service.</p>
+</div>
+
+<div class="card">
+<h3>One-Time Cleaning</h3>
+<p>Perfect for homes that need a quick refresh.</p>
+</div>
+
+<div class="card">
+<h3>Sanitizing & Deodorizing</h3>
+<p>Kills bacteria and leaves bins smelling fresh.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="how">
+
+<h2>How It Works</h2>
+
+<div class="steps">
+
+<div class="card">
+<h3>1. Schedule</h3>
+<p>Book your cleaning online or by phone.</p>
+</div>
+
+<div class="card">
+<h3>2. We Clean</h3>
+<p>We pressure wash and sanitize your trash bins.</p>
+</div>
+
+<div class="card">
+<h3>3. Fresh Bins</h3>
+<p>Your cans are left spotless, disinfected, and odor-free.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="pricing">
+
+<h2>Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-box">
+<h3>1 Bin</h3>
+<p>$10 – $15</p>
+</div>
+
+<div class="price-box">
+<h3>2 Bins</h3>
+<p>$18 – $25</p>
+</div>
+
+<div class="price-box">
+<h3>Monthly Plan</h3>
+<p>Discounted pricing available</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<h2>Why Choose Us</h2>
+
+<div class="why">
+
+<div class="card">
+<p>Eco-friendly cleaning</p>
+</div>
+
+<div class="card">
+<p>Removes bacteria & odors</p>
+</div>
+
+<div class="card">
+<p>Affordable and convenient</p>
+</div>
+
+<div class="card">
+<p>Local small business</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="contact">
+
+<h2>Get a Free Quote</h2>
+
+<form>
+
+<input type="text" placeholder="Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Phone">
+
+<input type="text" placeholder="Address">
+
+<input type="text" placeholder="Number of Bins">
+
+<textarea placeholder="Message"></textarea>
+
+<button class="button">Submit</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>FreshBin Power Washing</p>
+<p>Serving local neighborhoods</p>
+<p>© 2026 FreshBin Power Washing</p>
+
+</footer>
+
+</body>
+</html>
